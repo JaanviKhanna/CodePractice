@@ -4,7 +4,7 @@ hi! welcome to my little corner of github.
 
 i'm a computer science student exploring the world of programming, problem-solving and everything in between.
 
-this repository is where i'll be documenting my coding journey — from figuring out the basics to tackling more challenging problems. i'll be practising, making mistakes, finding better approaches and hopefully getting a little better every day.
+this repository is where i'll be documenting my coding journey from figuring out the basics to tackling more challenging problems. i'll be practising, making mistakes, finding better approaches and hopefully getting a little better every day.
 
 ### what i'm working on
 - building stronger problem-solving skills
