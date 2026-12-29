@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Conditional Statements
 - [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) - *Easy*
+
+## Hash Table
+- [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) - *Easy*
