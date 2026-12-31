@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Hash Table
 - [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) - *Easy*
+
+## Graphs
+- [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) - *Easy*
